@@ -1,0 +1,27 @@
+{
+  "name": "キンキュウレンラク｜現地の緊急連絡先カード",
+  "short_name": "キンキュウレンラク",
+  "description": "海外でくらす・旅行する人のための緊急連絡カードです。国をえらぶと警察・救急・消防の番号が入り、病院・大使館・学校・家の住所を書き足せます。電話で伝える言葉を現地語と日本語でならべ、運転手さんに見せる画面、読み上げ、さいふに入るカードの印刷、",
+  "id": "/kinkyuu-renraku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
